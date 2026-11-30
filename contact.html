@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Send a pre-order or question to North Star Bakery, and find our location and hours.">
+    <title>North Star Bakery - Contact</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <img src="images/bakery-logo_c.png" alt="North Star Bakery logo" width="150" height="128">
+        <h1>Contact and Pre-Orders</h1>
+        <nav aria-label="Primary">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html" aria-current="page">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="wide">
+            <h2>Send Us a Request</h2>
+            <p>Use this form to pre-order bread, pastries, or cakes. Please allow at least 48 hours for pre-orders. We will reply by email to confirm.</p>
+
+            <form action="/request" method="post">
+                <fieldset>
+                    <legend>Your Information</legend>
+                    <label for="fullName">Name:</label>
+                    <input type="text" id="fullName" name="fullName" minlength="2" maxlength="50" required>
+                    <br>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" placeholder="name@example.com" required>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Request Details</legend>
+                    <label for="requestType">Request Type:</label>
+                    <select id="requestType" name="requestType" required>
+                        <option value="">-- Select a request type --</option>
+                        <option value="preorder">Pre-order</option>
+                        <option value="event">Event or custom cake order</option>
+                        <option value="question">General question</option>
+                    </select>
+                    <br>
+                    <label for="pickupDate">Pickup Date:</label>
+                    <input type="date" id="pickupDate" name="pickupDate" min="2026-11-05" max="2027-12-31" required>
+                    <br>
+                    <label for="itemDetails">Item Details:</label>
+                    <br>
+                    <textarea id="itemDetails" name="itemDetails" rows="5" cols="40" maxlength="500" placeholder="Example: 2 Signature Loaves and 1 dozen cookies" required></textarea>
+                    <br>
+                    <label for="allergyNotes">Allergy Notes (if any):</label>
+                    <br>
+                    <textarea id="allergyNotes" name="allergyNotes" rows="3" cols="40" maxlength="300"></textarea>
+                </fieldset>
+
+                <button type="submit">Send Request</button>
+            </form>
+        </section>
+
+        <section>
+            <h2>Location</h2>
+            <p>
+                North Star Bakery<br>
+                42 Tree Street<br>
+                Northfield
+            </p>
+            <p>We are on the corner of Maple Street and 3rd Avenue, across from the bus stop.</p>
+            <p><a href="tel:+15555555550"> Call us: (555) 555-5550</a></p>
+            <p><a href="mailto:northstarbakery@example.com?subject=Bakery Question">Email: northstarbakery@example.com</a></p>
+        </section>
+
+        <section>
+            <h2>Hours of Operation</h2>
+            <ul>
+                <li>Monday to Friday: 6:00 a.m. to 6:00 p.m.</li>
+                <li>Saturday: 7:00 a.m. to 5:00 p.m.</li>
+                <li>Sunday: 8:00 a.m. to 2:00 p.m.</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 North Star Bakery</p>
+        <p>42 Tree Street | <a href="tel:+15555555550">(555) 555-5550</a></p>
+    </footer>
+</body>
+</html>
