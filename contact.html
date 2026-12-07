@@ -6,6 +6,7 @@
     <meta name="description" content="Send a pre-order or question to North Star Bakery, and find our location and hours.">
     <title>North Star Bakery - Contact</title>
     <link rel="stylesheet" href="css/styles.css">
+    <script src="js/scripts.js" defer></script>
 </head>
 <body>
     <header>
@@ -31,9 +32,11 @@
                     <legend>Your Information</legend>
                     <label for="fullName">Name:</label>
                     <input type="text" id="fullName" name="fullName" minlength="2" maxlength="50" required>
+                    <span class="error-message" id="fullName-error"></span>
                     <br>
                     <label for="email">Email:</label>
                     <input type="email" id="email" name="email" placeholder="name@example.com" required>
+                    <span class="error-message" id="email-error"></span>
                 </fieldset>
 
                 <fieldset>
@@ -45,13 +48,16 @@
                         <option value="event">Event or custom cake order</option>
                         <option value="question">General question</option>
                     </select>
+                    <span class="error-message" id="requestType-error"></span>
                     <br>
                     <label for="pickupDate">Pickup Date:</label>
                     <input type="date" id="pickupDate" name="pickupDate" min="2026-11-05" max="2027-12-31" required>
+                    <span class="error-message" id="pickupDate-error"></span>
                     <br>
                     <label for="itemDetails">Item Details:</label>
                     <br>
                     <textarea id="itemDetails" name="itemDetails" rows="5" cols="40" maxlength="500" placeholder="Example: 2 Signature Loaves and 1 dozen cookies" required></textarea>
+                    <span class="error-message" id="itemDetails-error"></span>
                     <br>
                     <label for="allergyNotes">Allergy Notes (if any):</label>
                     <br>
@@ -59,6 +65,7 @@
                 </fieldset>
 
                 <button type="submit">Send Request</button>
+                <p id="form-status"></p>
             </form>
         </section>
 

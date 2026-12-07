@@ -10,6 +10,7 @@
     --color-cream: #fbf6ef;
     --color-green: #4f5d59;
     --color-card: rgba(196, 159, 132, 0.15);
+    --color-error: #a12a1f;
 
     --font-heading: Georgia, "Times New Roman", serif;
     --font-body: "Segoe UI", Roboto, Arial, sans-serif;
@@ -306,6 +307,32 @@ textarea:focus {
     border-color: var(--color-green);
 }
 
+input.input-error,
+select.input-error,
+textarea.input-error {
+    border-color: var(--color-error);
+}
+
+.error-message {
+    display: block;
+    color: var(--color-error);
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+#form-status {
+    margin: var(--space-md) 0 0;
+    font-weight: 700;
+}
+
+#form-status.error {
+    color: var(--color-error);
+}
+
+#form-status.success {
+    color: var(--color-green);
+}
+
 button {
     min-height: 44px;
     padding: 12px 24px;
@@ -331,6 +358,54 @@ button:focus-visible {
 
 button:active {
     transform: scale(0.98);
+}
+
+.fav-button {
+    display: inline-block;
+    padding: 8px 16px;
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    color: var(--color-green);
+    background-color: var(--color-cream);
+    border: 2px solid var(--color-green);
+}
+
+.fav-button:hover {
+    color: var(--color-cream);
+    background-color: var(--color-green);
+}
+
+.save-button {
+    display: block;
+    margin-top: var(--space-xs);
+}
+
+.save-button.saved {
+    color: var(--color-cream);
+    background-color: var(--color-green);
+}
+
+.save-button.saved:hover {
+    background-color: var(--color-brown);
+}
+
+.hidden {
+    display: none;
+}
+
+#favorites ul {
+    padding-left: 0;
+}
+
+.favorite-item {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-sm);
+    margin: 0;
+    padding: var(--space-sm) 0;
+    border-bottom: 1px solid var(--color-tan);
 }
 
 footer {
